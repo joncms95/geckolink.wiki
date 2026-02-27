@@ -1,4 +1,4 @@
-# Short URL Strategy
+# Short URL Generation Strategy
 
 ## The Problem
 
