@@ -51,4 +51,4 @@ You are acting as a Senior Ruby on Rails Engineer. Follow these rules strictly w
 
 ---
 
-*Wiki: [Home](Home) · [Deploy](Deploy) · [Short-URL-Generation-Strategy](Short-URL-Generation-Strategy) · [Roadmap](Roadmap) · [Rules](Rules) · [Question](Question)*
+_Wiki: [Home](Home) · [Deploy](Deploy) · [Short-URL-Generation-Strategy](Short-URL-Generation-Strategy) · [Roadmap](Roadmap) · [Rules](Rules) · [Question](Question)_

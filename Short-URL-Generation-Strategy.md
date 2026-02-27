@@ -1,4 +1,4 @@
-# Short URL Generation Strategy
+# Short URL Strategy
 
 ## The Problem
 
@@ -54,4 +54,4 @@ As the database fills, collision probability increases and retries slow down wri
 
 ---
 
-*Wiki: [Home](Home) · [Deploy](Deploy) · [Short-URL-Generation-Strategy](Short-URL-Generation-Strategy) · [Roadmap](Roadmap) · [Rules](Rules) · [Question](Question)*
+_Wiki: [Home](Home) · [Deploy](Deploy) · [Short-URL-Generation-Strategy](Short-URL-Generation-Strategy) · [Roadmap](Roadmap) · [Rules](Rules) · [Question](Question)_

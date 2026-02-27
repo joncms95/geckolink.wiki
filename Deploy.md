@@ -286,4 +286,4 @@ Redeploy after changing env vars so the client bundle picks up the new base URL.
 
 ---
 
-*Wiki: [Home](Home) · [Deploy](Deploy) · [Short-URL-Generation-Strategy](Short-URL-Generation-Strategy) · [Roadmap](Roadmap) · [Rules](Rules) · [Question](Question)*
+_Wiki: [Home](Home) · [Deploy](Deploy) · [Short-URL-Generation-Strategy](Short-URL-Generation-Strategy) · [Roadmap](Roadmap) · [Rules](Rules) · [Question](Question)_

@@ -22,12 +22,12 @@ Log in to see the analytics dashboard with sample links.
 | **[Tech Stack](#tech-stack)**                                          | Backend, database, frontend, testing, tooling                |
 | **[Architecture & Design Decisions](#architecture--design-decisions)** | Domain design, auth, dashboard, links, metadata, scalability |
 | **[API Endpoints](#api-endpoints)**                                    | All API routes and auth requirements                         |
-| **[Installation & Setup (macOS)](#installation--setup-macos)**        | Prerequisites, local dev, tests, deployment                  |
+| **[Installation & Setup (macOS)](#installation--setup-macos)**         | Prerequisites, local dev, tests, deployment                  |
 | **[Security](#security)**                                              | Input sanitization, rate limiting, auth, errors              |
 | **[Project Structure](#project-structure)**                            | Directory layout (app, client, config, spec, docs)           |
 | **[Code style](#code-style)**                                          | Rufo, RuboCop, Prettier                                      |
 | **[Documentation](#documentation)**                                    | Other wiki pages (Deploy, Roadmap, Rules, etc.)              |
-| **[Closing Remarks](#closing-remarks)**                                | Local vs. production-scale considerations                   |
+| **[Closing Remarks](#closing-remarks)**                                | Local vs. production-scale considerations                    |
 
 ---
 
@@ -259,4 +259,4 @@ MIT
 
 ---
 
-*Wiki: [Home](Home) · [Deploy](Deploy) · [Short-URL-Generation-Strategy](Short-URL-Generation-Strategy) · [Roadmap](Roadmap) · [Rules](Rules) · [Question](Question)*
+_Wiki: [Home](Home) · [Deploy](Deploy) · [Short-URL-Generation-Strategy](Short-URL-Generation-Strategy) · [Roadmap](Roadmap) · [Rules](Rules) · [Question](Question)_
