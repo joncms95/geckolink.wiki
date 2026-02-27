@@ -58,4 +58,4 @@
 
 ---
 
-_Wiki: [Home](Home) · [Deploy](Deploy) · [Short-URL-Generation-Strategy](Short-URL-Generation-Strategy) · [Roadmap](Roadmap) · [Rules](Rules) · [Question](Question)_
+_Wiki: [Home](Home) · [Deploy](Deploy) · [Strategy](Strategy) · [Roadmap](Roadmap) · [Rules](Rules) · [Question](Question)_
