@@ -234,7 +234,7 @@ docs/                  # In-repo docs; wiki content lives in this GitHub Wiki
 ## Documentation
 
 - **[Deploy](Deploy)** — DigitalOcean + Docker Compose (HTTP and HTTPS).
-- **[Short-URL-Generation-Strategy](Short-URL-Generation-Strategy)** — Design notes and key generation.
+- **[Strategy](Strategy)** — Design notes and key generation.
 - **[Roadmap](Roadmap)** — Development phases.
 - **[Rules](Rules)** — Code standards and instructions.
 - **[Question](Question)** — Original assignment spec.
