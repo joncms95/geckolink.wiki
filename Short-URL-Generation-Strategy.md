@@ -1,3 +1,5 @@
+# Short URL Generation Strategy
+
 ## The Problem
 
 We need to generate short, URL-safe strings (short keys) that map to long target URLs.
@@ -49,3 +51,7 @@ At 1,000 links generated per second, it would take ~100 years to reach a 1% coll
 ### Limitations
 
 As the database fills, collision probability increases and retries slow down writes. The fallback to 8 characters mitigates this.
+
+---
+
+*Wiki: [Home](Home) · [Deploy](Deploy) · [Short-URL-Generation-Strategy](Short-URL-Generation-Strategy) · [Roadmap](Roadmap) · [Rules](Rules) · [Question](Question)*
